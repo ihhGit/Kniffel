@@ -36,7 +36,7 @@ Zusätzlich sollte das Spiel möglichst benutzerfreundlich und übersichtlich ge
 
 ## Programmiersprache
 
-- Python 3
+- Python
 
 ## Bibliotheken
 
@@ -239,7 +239,7 @@ Verwaltet:
 
 ## Voraussetzungen
 
-- Python 3 installiert
+- Python installiert
 - Pygame installiert
 
 ---
