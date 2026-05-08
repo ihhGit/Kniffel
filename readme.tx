@@ -1,0 +1,250 @@
+# Kniffel mit Python und Pygame
+
+## Projektbeschreibung
+
+Dieses Projekt ist eine digitale Umsetzung des bekannten Würfelspiels **Kniffel** mit der Programmiersprache **Python** und der Bibliothek **Pygame**.
+
+Das Spiel ermöglicht mehreren Spielern das klassische Kniffel-Spiel direkt auf dem Computer zu spielen. Dabei wurden sowohl die Spielregeln als auch eine moderne grafische Benutzeroberfläche umgesetzt.
+
+Das Projekt beinhaltet:
+
+- Würfelanimationen
+- Punktesystem
+- Mehrspieler-Modus
+- grafische Benutzeroberfläche
+- moderne UI-Elemente
+- Gewinnerberechnung
+- interaktive Steuerung mit Maus und Tastatur
+
+---
+
+# Ziel des Projekts
+
+Ziel des Projekts war die Entwicklung eines vollständigen Kniffel-Spiels mit:
+
+- objektorientierter Programmierung
+- grafischer Benutzeroberfläche
+- interaktiven Spielelementen
+- sauberer Spielstruktur
+- moderner Benutzerführung
+
+Zusätzlich sollte das Spiel möglichst benutzerfreundlich und übersichtlich gestaltet werden.
+
+---
+
+# Verwendete Technologien
+
+## Programmiersprache
+
+- Python 3
+
+## Bibliotheken
+
+- Pygame
+
+---
+
+# Funktionen des Spiels
+
+## Spielerverwaltung
+
+Beim Start des Spiels können mehrere Spielernamen eingegeben werden.
+
+Das Spiel unterstützt:
+- mindestens 2 Spieler
+- beliebig viele Spieler
+
+---
+
+## Würfelsystem
+
+Das Spiel verwendet fünf Würfel.
+
+### Funktionen:
+- Würfeln mit Animation
+- Würfel halten
+- erneutes Würfeln einzelner Würfel
+- maximal 3 Würfe pro Runde
+
+---
+
+## Würfelanimationen
+
+Die Würfel besitzen eine einfache Animation:
+
+- Beim Würfeln wechseln die Zahlen mehrfach schnell hintereinander
+- Dadurch entsteht ein realistischer Würfeleffekt
+- Animierende Würfel werden farblich hervorgehoben
+
+Farben:
+- Gelb → Würfel animiert
+- Grün → Würfel gehalten
+- Weiß → normaler Würfel
+
+---
+
+# Benutzeroberfläche
+
+Die Benutzeroberfläche wurde modern gestaltet.
+
+## Designmerkmale
+
+- abgerundete Buttons
+- Hover-Effekte
+- moderne Farbpalette
+- klare Menüführung
+- übersichtliche Scorecard
+- flüssige Animationen
+
+---
+
+# Spielregeln
+
+Das Spiel basiert auf den klassischen Kniffel-Regeln.
+
+## Obere Sektion
+
+- Einser
+- Zweier
+- Dreier
+- Vierer
+- Fünfer
+- Sechser
+
+## Untere Sektion
+
+- Dreierpasch
+- Viererpasch
+- Full House
+- Kleine Straße
+- Große Straße
+- Kniffel
+- Chance
+
+---
+
+# Punkteberechnung
+
+## Beispiele
+
+### Dreierpasch
+Mindestens drei gleiche Würfel.
+
+Punkte:
+- Summe aller Würfel
+
+---
+
+### Full House
+Drei gleiche + zwei gleiche Würfel.
+
+Punkte:
+- 25
+
+---
+
+### Kleine Straße
+Vier aufeinanderfolgende Zahlen.
+
+Punkte:
+- 30
+
+---
+
+### Große Straße
+Fünf aufeinanderfolgende Zahlen.
+
+Punkte:
+- 40
+
+---
+
+### Kniffel
+Fünf gleiche Würfel.
+
+Punkte:
+- 50
+
+---
+
+# Spielablauf
+
+1. Spieler starten das Spiel
+2. Spielernamen werden eingegeben
+3. Spieler würfeln abwechselnd
+4. Würfel können gehalten werden
+5. Nach maximal 3 Würfen wird eine Kategorie gewählt
+6. Punkte werden gespeichert
+7. Der nächste Spieler ist an der Reihe
+8. Nach allen Runden wird der Gewinner berechnet
+
+---
+
+# Gewinnerberechnung
+
+Am Ende des Spiels:
+
+- werden alle Punkte addiert
+- der Spieler mit der höchsten Punktzahl gewinnt
+- ein Gewinnerbildschirm wird angezeigt
+
+---
+
+# Projektstruktur
+
+## Hauptbestandteile
+
+### Game
+Steuert:
+- Spielablauf
+- Runden
+- Spielerwechsel
+- Gewinnerberechnung
+
+---
+
+### Dice
+Verwaltet:
+- Würfelwert
+- Animation
+- Halten von Würfeln
+
+---
+
+### ScoreCard
+Speichert:
+- alle Punkte
+- belegte Kategorien
+- Gesamtpunktzahl
+
+---
+
+### Rules
+Berechnet:
+- Punkte
+- Kombinationen
+- Kniffel-Regeln
+
+---
+
+### Player
+Verwaltet:
+- Spielernamen
+- Würfe
+- Punktestand
+
+---
+
+# Installation
+
+## Voraussetzungen
+
+- Python 3 installiert
+- Pygame installiert
+
+---
+
+## Pygame installieren
+
+```bash
+pip install pygame
